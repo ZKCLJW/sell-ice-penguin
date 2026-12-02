@@ -11,7 +11,7 @@ import { join } from "node:path";
 // The entry text itself. Do not edit without re-checking the gate:
 // 1..199 characters, a single line, not only whitespace.
 const TEXT =
-  "It's not ice you're buying — it's the look on every other penguin's face when yours arrives in perfect cubes.";
+  "Every suitor on this beach brings her a pebble. Be the one who arrives with a perfect cube of clear ice — the only gift here guaranteed to melt her.";
 
 const LIMIT = 199;
 
